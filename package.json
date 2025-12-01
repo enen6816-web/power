@@ -1,0 +1,15 @@
+{
+  "name": "never-say-goodbye",
+  "version": "1.0.0",
+  "description": "智能助手聊天应用",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "node-fetch": "^2.6.7"
+  },
+  "engines": {
+    "node": "16.x || 18.x"
+  }
+}
